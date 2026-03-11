@@ -1,0 +1,28 @@
+
+  #sentence {
+    background-color: lightgrey;
+}
+
+#sent-count {
+    background-color: lightgrey;
+}
+
+button {
+    background-color: grey;
+}  
+
+/* input{
+background-color: lightgrey;
+padding:5px;
+}
+
+button{
+background-color: grey;
+color:white;
+padding:5px 10px;
+}
+
+ul{
+list-style-type: disc;
+padding-left: 20px;
+} */
