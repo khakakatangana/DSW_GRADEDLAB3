@@ -1,4 +1,4 @@
- // ================== Sentence Counter ==================
+// sentence count
 document.getElementById("Execute").onclick = function() {
     let sentence = document.getElementById("sentence").value;
 
@@ -8,21 +8,21 @@ document.getElementById("Execute").onclick = function() {
     // Split words and remove empty strings
     let words = sentence.split(" ").filter(word => word !== "");
 
-    // Count words
+    //  this one Counts words
     let count = words.length;
 
-    // Display count
+    //  this one Displays count
     document.getElementById("sent-count").value = count;
 
-    // Display words underlined
+    //  this one Displays words underlined
     let output = words.map(word => "<u>" + word + "</u>").join(" ");
     document.getElementById("words").innerHTML = output;
 };
 
-// ================== To Do List ==================
+// to do list 
 let removedCount = 0;
 
-// Add button
+// this code Handles Add button click
 document.getElementById("add").onclick = function() {
     let text = document.getElementById("item").value.trim();
     if (text === "") return; // ignore empty input
@@ -35,11 +35,11 @@ document.getElementById("add").onclick = function() {
     document.getElementById("item").value = "";
 };
 
-// Remove button
+// this code Handles Remove button click
 document.getElementById("remove").onclick = function() {
     let text = document.getElementById("item").value.trim().toLowerCase();
 
-    // Get current list items
+    // this code Gets current list items
     let items = document.querySelectorAll("#list li");
 
     for (let i = 0; i < items.length; i++) {
@@ -48,11 +48,11 @@ document.getElementById("remove").onclick = function() {
             items[i].remove();
             removedCount++;
 
-            // Show removed items
+            //  this block of code shows removed items
             document.getElementById("removed-items").innerHTML +=
                 "<p style='color:red;font-weight:bold'>" + removed + "</p>";
 
-            // Update removed count
+            //basically this one  Updates removed count
             document.getElementById("removed-count").innerHTML =
                 "<span style='color:green'>" + removedCount + " item(s) removed</span>";
 
@@ -64,7 +64,7 @@ document.getElementById("remove").onclick = function() {
     document.getElementById("item").value = "";
 };
 
-// ================== Function to alternate list colours ==================
+
 function updateColours() {
     let items = document.querySelectorAll("#list li");
     for (let i = 0; i < items.length; i++) {
